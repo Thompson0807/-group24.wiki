@@ -1,4 +1,48 @@
-Welcome to the - wiki!
+Welcome to the - wiki!<table>
+   <tr>
+        <td colspan="2">Deliverable</td>
+        <td rowspan="2">Resource name </td>
+        <td rowspan="2">Amount of resource required in (hours) or (number of items) </td>
+        <td rowspan="2">Cost </td>
+   <tr>
+      <td>Tasks </td>
+      <td>Description </td>
+      <td>
+   <tr>
+      <td>1.0 </td>
+      <td>Planning – prepare meeting </td>
+      <td>Team members meeting (workshop) </td>
+      <td>4 hours </td>
+      <td>4x30$= 120$  </td>
+   </tr>
+   <tr>
+      <td>3.1 </td>
+      <td>Design a website </td>
+      <td>Laptop </td>
+      <td>2 laptops </td>
+      <td>2x500$ = 1000$ </td>
+   </tr>
+   <tr>
+      <td>…… </td>
+      <td>… </td>
+      <td></td>
+      <td></td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>Total </td>
+      <td></td>
+      <td></td>
+      <td></td>
+      <td>1120$ NZ </td>
+   </tr>
+   <tr>
+      <td></td>
+   </tr>
+</table>
+
+<table>
+   <tr>
 This is our agile project , our group is 24
 **Introduction**
 
