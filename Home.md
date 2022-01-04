@@ -153,13 +153,3 @@ Presenter: Thompson,Trump，George</p>
 </body>
 
 </html>
-
-## UAT
-|When: 16/12/2021 09:00 AM| |Who: Myname|Application: ParkMate||
-|------|-----|-----|------|-----|
-|Note: please make sure you fill all information related to your project below and convert/include link to Wiki Or readme.md (GitHub)
-|ID|Scenario Title|Scenario Title|Scenario|Remarks|------|-----|-----|------|-----|
-|1| Startup page |filed|Program startup, when Parkmate app launched will quite fast back |The time and the banner looks a bit confusing as there are two times given|
-|2|Startup page notification|Pass|When the app is running, a notification will pop-up asking users for permission. |The notification is clearly shown on the mobile app, asking whether users can accept to share their location or not. |
-|3|Link operation|pass|When we click the link, we can quickly to find load the content of the web page|
-|4|Picture loading|pass|When the app is running,The loading of the diagram was a little slow, but it was finally loaded|
