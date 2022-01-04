@@ -1,4 +1,4 @@
-Welcome to the Group24---2021 wiki!
+Welcome to the Group24 2021 wiki!
 ## Introduction
 This is our agile project, our group is group(no.5)
 *Geroge(Zheng Liu)
